@@ -1,0 +1,34 @@
+{
+  "name": "stellar-agent-vault",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "On-chain spending-policy smart vault and x402 payment gateway for autonomous AI agents on Stellar (Soroban).",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:contract": "stellar contract build",
+    "test:contract": "cargo test",
+    "build:sdk": "npm run build --workspace=@agent-vault/x402-stellar",
+    "test:sdk": "npm run test --workspace=@agent-vault/x402-stellar",
+    "build:web": "npm run build --workspace=@agent-vault/web",
+    "build": "npm run build:sdk && npm run build:web",
+    "test": "npm run test:contract && npm run test:sdk",
+    "typecheck": "npm run typecheck --workspace=@agent-vault/x402-stellar && npm run typecheck --workspace=@agent-vault/web",
+    "deploy:testnet": "tsx scripts/deploy-testnet.ts",
+    "demo:testnet": "tsx scripts/demo-testnet.ts",
+    "server": "tsx packages/x402-stellar/src/cli-server.ts",
+    "mcp": "tsx packages/x402-stellar/src/mcp-server.ts",
+    "dev:web": "npm run dev --workspace=@agent-vault/web"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

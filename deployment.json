@@ -1,0 +1,24 @@
+{
+  "network": "testnet",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "vaultContractId": "CATQWOA3A3OHBJN2HVOQFILYV2GCH44FQ7QGTIT6D5XYTNLS2EGGLSFY",
+  "tokenContractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "owner": "GBGV7WTD7HUJOWW7JBD27LHR7YUAKK5DBPNFO64M7ZYML6WXOWOZCJI4",
+  "agent": "GB2F7EIXZKN6FNBVKTL2C4AHNE2DMJ5NHJZ5JAISRHIT4QM2WMA7DYWG",
+  "merchant": "GDRHKLCAGKYZD6URRJHUI2LKHR5IFYXCXFMBP2T5PMRYTO7US6SEFU7I",
+  "deployedAt": "2026-12-18T10:36:05.811Z",
+  "expiresAtLedger": 6433301,
+  "txHashes": {
+    "deposit": "321a8b65fef69ef1cced88e20b0b2f5f4c9c7e21b45260984241a6c4f693cf23",
+    "registerAgent": "f97a8ee33b80be9a541050890ea93bafead73726dbd58fe0dfc2bbd9eba8fa2c"
+  },
+  "demo": {
+    "verifiedAt": "2026-12-18T10:36:28.841Z",
+    "invoiceIdHex": "3f62266be477036b4b383e8eadc882769068e37c4d54fa50b8556168214d71cf",
+    "txHashes": {
+      "payment": "b1853c8c5e71162388c861e95128a224949d9f2ae0a9488ae129e8eece6229f6",
+      "pause": "1c32e505b8b0742bc1edc502564e8369ac95644cbbe4dbda5a32ec8c3251f198",
+      "unpause": "d0cb2abb165b58cf85cc8172b3012a8374e6888eedcbaab300c452c2250f0cae"
+    }
+  }
+}

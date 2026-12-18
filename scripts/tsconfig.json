@@ -1,0 +1,5 @@
+{
+  "extends": "../packages/x402-stellar/tsconfig.json",
+  "compilerOptions": { "rootDir": "..", "noEmit": true },
+  "include": ["*.ts"]
+}
