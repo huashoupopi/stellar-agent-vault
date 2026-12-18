@@ -102,7 +102,11 @@ stellar-agent-vault/
 └── docs/console-preview.png     # Live Testnet console screenshot
 ```
 
-## Quick Verification for Judges
+## How to run
+
+### What is live vs. demo scope
+- **Live on Stellar Testnet**: All Soroban contract policy checks (`VaultError #1`–`#13`), SEP-41 XLM transfers, persistent `SpendReceipt` storage, owner kill-switch (`set_paused`), x402 HTTP 402 → 200 settlement verification, MCP stdio tool execution, and real-time console RPC state/events.
+- **Demo fixture scope**: The sample merchant route `GET /api/x402/market-quote` returns a fixed sample `XLM/USD` quote payload (`0.1250`) rather than a live exchange market feed, so judges can test paid API unlocking end-to-end without configuring third-party exchange keys.
 
 ### 1. Run all local unit tests & strict checks (no Testnet keys required)
 
